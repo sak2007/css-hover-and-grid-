@@ -1,0 +1,100 @@
+.p1{
+    width: 300px;
+    height: 250px;
+    border-color: black;
+}
+.p1:hover{
+   transform: scale(1.5,1.5);}
+   
+   .p2{
+
+ width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: width 4s , height 4s;
+}
+.p2:hover{
+ width: 300px;
+ height: 300px;
+}
+.d5{
+    height: 300px;
+    width:300px;
+    background-color: blue;
+    animation-name: myAnimation;
+    animation-duration: 4s;
+    position: relative;
+    animation-iteration-count: infinite;
+}
+@keyframes myAnimation{
+    /*from{ background-color: black;}
+    to{
+        background-color: red;
+    }*/
+     0%   {background-color:red; left:0px; top:220px;}
+  25%  {background-color:yellow; left:200px; top:220px;}
+  50%  {background-color:blue; left:600px; top:100px;}
+  75%  {background-color:green; left:110px; top:200px;}
+  100% {background-color:red; left:100px; top:011px;}
+}
+.d6{
+     height: 300px;
+    width:300px;
+    background-color: rgb(84, 84, 87);
+    animation-name: myAni;
+    animation-duration: 4s;
+     animation-iteration-count: infinite;
+}
+@keyframes myAni{
+    from{background-color: green;}
+    to{
+        background-color: blue;
+    }
+}
+:root{
+    --primary-bg-color:red;
+    --font-color:rgb(105, 31, 155);
+    --font-size:20px;
+}
+.d7{
+    background-color: var(--primary-bg-color);
+    color: var var(--font-color);
+    font-size:var(--font-size);
+}
+.container {
+  display: grid;
+  grid-template-columns: auto  auto auto;
+  background-color: rgb(5, 5, 5);
+  padding: 10px;
+  gap: 50px;
+}
+
+.container div {
+    border: 1px solid rebeccapurple;
+  background-color: #db610fdc;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+
+
+  }
+
+.cc9{
+  border: 1px solid black;
+ box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+ width:300px;
+ height:500px;
+ text-align: center;
+ border-radius: 12px;
+ margin-top: 20px;
+}
+.par{
+    width: 100%;
+     display: grid;
+  grid-template-columns: auto auto auto auto;
+    margin:0 auto;
+    gap: 10px;
+   
+    justify-content: center;
+    align-items: center;
+}
